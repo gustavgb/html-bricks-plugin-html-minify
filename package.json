@@ -30,6 +30,6 @@
     "html-bricks": "0.x"
   },
   "dependencies": {
-    "html-minifier": "^4.0.0"
+    "html-minifier": "^5.0.1"
   }
 }
